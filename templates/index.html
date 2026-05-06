@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Prediction - Quantum ML Mushroom Classifier{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>Mushroom Classification</h1>
+        <p>Enter mushroom characteristics to predict edibility using quantum ML</p>
+    </div>
+</section>
+
+<section class="prediction-section">
+    <div class="container">
+        <div class="prediction-wrapper">
+            <div class="prediction-intro">
+                <h2>How to Use</h2>
+                <p>Select the characteristics of the mushroom you want to classify. The more accurate your inputs, the better the prediction. Our Quantum VQC model will analyze all 22 features to determine if the mushroom is edible or poisonous.</p>
+            </div>
+
+            <form method="POST" action="{{ url_for('predict') }}" class="prediction-form">
+                <div class="form-grid">
+                    {% for col in columns %}
+                    <div class="form-group">
+                        <label for="{{ col }}">
+                            {{ col.replace('-', ' ').title() }}
+                            <span class="field-indicator"></span>
+                        </label>
+                        <select name="{{ col }}" id="{{ col }}" class="form-select" required>
+                            <option value="">Select {{ col.replace('-', ' ').title() }}</option>
+                            {% for opt in choices[col] %}
+                                <option value="{{ opt }}">{{ opt }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <span class="btn-icon">⚛</span>
+                        Run Quantum Prediction
+                    </button>
+                    <button type="reset" class="btn btn-secondary">Reset Form</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}

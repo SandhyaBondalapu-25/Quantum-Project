@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+
+{% block title %}About - Quantum ML Mushroom Classifier{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>About Quantum ML Classifier</h1>
+        <p>Exploring the intersection of quantum computing and machine learning</p>
+    </div>
+</section>
+
+<section class="about-content">
+    <div class="container">
+        <div class="about-section">
+            <h2>Project Overview</h2>
+            <p>
+                The Quantum ML Mushroom Classifier represents a cutting-edge application of quantum machine learning 
+                to solve real-world classification problems. This project demonstrates how Variational Quantum Classifiers (VQC) 
+                can be applied to predict mushroom edibility based on various physical and biological characteristics.
+            </p>
+            <p>
+                Unlike classical machine learning approaches, our quantum classifier leverages quantum mechanical principles 
+                such as superposition and entanglement to explore solution spaces more efficiently, potentially offering 
+                computational advantages for certain problem classes.
+            </p>
+        </div>
+
+        <div class="about-section">
+            <h2>What is VQC?</h2>
+            <p>
+                A <strong>Variational Quantum Classifier (VQC)</strong> is a hybrid quantum-classical machine learning algorithm 
+                that combines:
+            </p>
+            <ul class="feature-list">
+                <li><strong>Quantum Feature Maps:</strong> Transform classical data into quantum states</li>
+                <li><strong>Variational Quantum Circuits:</strong> Parameterized quantum circuits that can be optimized</li>
+                <li><strong>Classical Optimization:</strong> Classical optimizers to train the quantum parameters</li>
+                <li><strong>Measurement:</strong> Quantum measurements to extract classification results</li>
+            </ul>
+            <p>
+                The VQC learns to classify data by optimizing the parameters of quantum gates to minimize a cost function, 
+                effectively training the quantum model to distinguish between different classes.
+            </p>
+        </div>
+
+        <div class="about-section">
+            <h2>Dataset</h2>
+            <p>
+                Our model is trained on a comprehensive mushroom dataset containing 22 different attributes including:
+            </p>
+            <div class="attributes-grid">
+                <div class="attribute-category">
+                    <h4>Cap Features</h4>
+                    <ul>
+                        <li>Shape</li>
+                        <li>Surface</li>
+                        <li>Color</li>
+                    </ul>
+                </div>
+                <div class="attribute-category">
+                    <h4>Gill Features</h4>
+                    <ul>
+                        <li>Attachment</li>
+                        <li>Spacing</li>
+                        <li>Size</li>
+                        <li>Color</li>
+                    </ul>
+                </div>
+                <div class="attribute-category">
+                    <h4>Stalk Features</h4>
+                    <ul>
+                        <li>Shape</li>
+                        <li>Root</li>
+                        <li>Surface</li>
+                        <li>Color</li>
+                    </ul>
+                </div>
+                <div class="attribute-category">
+                    <h4>Other Features</h4>
+                    <ul>
+                        <li>Bruises</li>
+                        <li>Odor</li>
+                        <li>Veil properties</li>
+                        <li>Ring characteristics</li>
+                        <li>Spore print color</li>
+                        <li>Population</li>
+                        <li>Habitat</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Technical Implementation</h2>
+            <h3>QRAC Encoding</h3>
+            <p>
+                We employ Quantum Random Access Coding (QRAC) to efficiently encode classical data into quantum states. 
+                This encoding scheme allows us to represent classical information in quantum space while maintaining 
+                computational efficiency.
+            </p>
+            <h3>Model Architecture</h3>
+            <p>
+                The VQC architecture consists of:
+            </p>
+            <ul class="feature-list">
+                <li>A feature map layer that encodes input data</li>
+                <li>Variational layers with parameterized rotation and entangling gates</li>
+                <li>Measurement operations to extract classification probabilities</li>
+                <li>Post-processing to determine the final classification label</li>
+            </ul>
+        </div>
+
+        <div class="about-section">
+            <h2>Quantum Advantage</h2>
+            <p>
+                While current quantum hardware is still in its early stages, this project demonstrates the potential of 
+                quantum machine learning algorithms. As quantum computers become more powerful and accessible, 
+                VQCs and similar algorithms may provide significant advantages for:
+            </p>
+            <ul class="feature-list">
+                <li>High-dimensional data classification</li>
+                <li>Pattern recognition in complex datasets</li>
+                <li>Problems with inherent quantum structure</li>
+                <li>Future applications in drug discovery, finance, and optimization</li>
+            </ul>
+        </div>
+
+        <div class="about-section">
+            <h2>Future Directions</h2>
+            <p>
+                This project is a stepping stone toward more advanced quantum machine learning applications. 
+                Future enhancements may include:
+            </p>
+            <ul class="feature-list">
+                <li>Integration with real quantum hardware (IBM Quantum)</li>
+                <li>More sophisticated feature encoding techniques</li>
+                <li>Hybrid classical-quantum architectures</li>
+                <li>Extension to multi-class classification problems</li>
+                <li>Real-time model updates and continuous learning</li>
+            </ul>
+        </div>
+
+        <div class="about-cta">
+            <h2>Interested in Learning More?</h2>
+            <p>Try our prediction tool or get in touch with us!</p>
+            <div class="cta-buttons">
+                <a href="{{ url_for('prediction') }}" class="btn btn-primary">Try Prediction</a>
+                <a href="{{ url_for('contact') }}" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+

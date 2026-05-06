@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Quantum ML Mushroom Classifier{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-quantum">Quantum</span>
+                <span class="title-ml">Machine Learning</span>
+                <span class="title-subtitle">for Mushroom Classification</span>
+            </h1>
+            <p class="hero-description">
+                Experience the future of classification with our cutting-edge Quantum Variational Quantum Classifier (VQC). 
+                Leveraging quantum computing principles to accurately predict mushroom edibility with unprecedented precision.
+            </p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('prediction') }}" class="btn btn-primary">Try Prediction</a>
+                <a href="{{ url_for('about') }}" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="quantum-animation">
+                <div class="quantum-orb orb-1"></div>
+                <div class="quantum-orb orb-2"></div>
+                <div class="quantum-orb orb-3"></div>
+                <div class="quantum-center"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Why Quantum Machine Learning?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Quantum Advantage</h3>
+                <p>Harness quantum superposition and entanglement to process complex patterns that classical computers struggle with.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>High Accuracy</h3>
+                <p>Our VQC model achieves exceptional classification accuracy by exploring quantum feature spaces.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔬</div>
+                <h3>Advanced Algorithms</h3>
+                <p>Utilizing Variational Quantum Classifiers with optimized quantum circuits for maximum performance.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <h3>Scalable Technology</h3>
+                <p>Built on Qiskit, IBM's open-source quantum computing framework, ensuring reliability and scalability.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section class="how-it-works">
+    <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Input Features</h3>
+                <p>Provide mushroom characteristics including cap shape, color, odor, gill properties, and more.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Quantum Encoding</h3>
+                <p>Your input is encoded into a quantum state using advanced feature mapping techniques.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Quantum Processing</h3>
+                <p>The VQC processes the quantum state through optimized variational quantum circuits.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">04</div>
+                <h3>Classification Result</h3>
+                <p>Receive an accurate prediction: Edible 🍄 or Poisonous ☠️</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technology Stack Section -->
+<section class="technology">
+    <div class="container">
+        <h2 class="section-title">Technology Stack</h2>
+        <div class="tech-grid">
+            <div class="tech-item">
+                <h4>Qiskit</h4>
+                <p>IBM's quantum computing framework</p>
+            </div>
+            <div class="tech-item">
+                <h4>VQC</h4>
+                <p>Variational Quantum Classifier</p>
+            </div>
+            <div class="tech-item">
+                <h4>QRAC Encoding</h4>
+                <p>Quantum Random Access Coding</p>
+            </div>
+            <div class="tech-item">
+                <h4>Flask</h4>
+                <p>Python web framework</p>
+            </div>
+            <div class="tech-item">
+                <h4>NumPy</h4>
+                <p>Numerical computing</p>
+            </div>
+            <div class="tech-item">
+                <h4>Scikit-learn</h4>
+                <p>Machine learning utilities</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Experience Quantum ML?</h2>
+            <p>Try our prediction tool and witness the power of quantum computing in action.</p>
+            <a href="{{ url_for('prediction') }}" class="btn btn-large">Start Predicting Now</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+

@@ -1,0 +1,8 @@
+flask
+numpy
+pandas
+joblib
+scikit-learn
+qiskit==1.2.4
+qiskit-machine-learning==0.8.4
+qiskit-aer-gpu==0.15.1

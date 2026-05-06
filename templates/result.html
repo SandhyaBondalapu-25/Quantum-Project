@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Prediction Result - Quantum ML Mushroom Classifier{% endblock %}
+
+{% block content %}
+<section class="result-section">
+    <div class="container">
+        <div class="result-wrapper">
+            <div class="result-header">
+                <h1>Prediction Result</h1>
+                <p>Quantum ML Classification Complete</p>
+            </div>
+
+            <div class="result-card">
+                <div class="result-icon {% if 'Edible' in result %}result-edible{% else %}result-poisonous{% endif %}">
+                    {% if 'Edible' in result %}
+                        🍄
+                    {% else %}
+                        ☠️
+                    {% endif %}
+                </div>
+                <h2 class="result-title">{{ result }}</h2>
+                <div class="result-status {% if 'Edible' in result %}status-safe{% else %}status-danger{% endif %}">
+                    {% if 'Edible' in result %}
+                        Safe to Consume
+                    {% else %}
+                        Do Not Consume
+                    {% endif %}
+                </div>
+                <p class="result-note">
+                    {% if 'Edible' in result %}
+                        Based on the quantum ML analysis, this mushroom appears to be edible. However, always consult with an expert mycologist before consuming any wild mushrooms.
+                    {% else %}
+                        ⚠️ Warning: This mushroom has been classified as poisonous. Do not consume under any circumstances. Always verify with a certified mycologist.
+                    {% endif %}
+                </p>
+            </div>
+
+            <div class="input-summary">
+                <h3>Input Summary</h3>
+                <div class="input-grid">
+                    {% for key, val in inputs.items() %}
+                    <div class="input-item">
+                        <span class="input-label">{{ key.replace('-', ' ').title() }}:</span>
+                        <span class="input-value">{{ val }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <a href="{{ url_for('prediction') }}" class="btn btn-primary">
+                    <span class="btn-icon">🔄</span>
+                    Make Another Prediction
+                </a>
+                <a href="{{ url_for('home') }}" class="btn btn-secondary">Back to Home</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
